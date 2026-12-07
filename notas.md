@@ -1,4 +1,4 @@
-# Mis notas de la ruta Full Stack
+# cambiamos algo
 
 ## Cómo funciona la web
 - El navegador es el cliente y pide páginas al servidor.
